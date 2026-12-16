@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1D4ED8,100:06B6D4&height=210&section=header&text=Jo%C3%A3o%20Victor&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Web%2C%20Mobile%20%26%20Software%20Engineering&descAlignY=63&descSize=18" alt="Banner João Victor" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1D4ED8,100:06B6D4&height=200&section=header&text=Jo%C3%A3o%20Victor&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Web%20e%20Mobile&descAlignY=63&descSize=18" alt="Banner João Victor" />
 </div>
 
 <!-- Typing Animation -->
@@ -120,8 +120,8 @@ Aqui estão reunidos **todos os meus projetos públicos** no GitHub, cobrindo ap
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=jvmoraisr&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&locale=pt-br" alt="GitHub Stats de João Victor" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jvmoraisr&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens Mais Usadas" />
+  <img height="135" src="https://github-readme-stats.vercel.app/api?username=jvmoraisr&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&locale=pt-br" alt="GitHub Stats de João Victor" />
+  <img height="135" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jvmoraisr&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens Mais Usadas" />
 </div>
 
 <br/>
